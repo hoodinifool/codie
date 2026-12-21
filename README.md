@@ -1,13 +1,28 @@
 <p align="center"><img src="assets/codie.png" width="92" alt=""></p>
 <h1 align="center">Codie for Tabby</h1>
-<p align="center">Chat with Codex and Claude Code over SSH, right inside your terminal.</p>
+<p align="center">Run Codex and Claude Code over SSH with a separate chat, plan and file list for each task.</p>
 <p align="center"><a href="https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-Windows.zip"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-macOS-Universal.zip"><strong>Download for Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hoodinifool/codie/releases/latest">Release notes</a></p>
 
-Codie uses the SSH connection you already have open in [Tabby](https://github.com/Eugeny/tabby). Pick a project on your server, ask an agent to make a plan, then follow each step as it runs. Switch back to the terminal with one shortcut.
+Codie adds a chat window to [Tabby](https://github.com/Eugeny/tabby) on Windows and macOS. Pick an open SSH connection, choose a folder on your Linux server and describe what you want done. Codex or Claude Code works on the files in that folder. You can follow the work in chat and switch back to your terminal with one shortcut.
 
-![Codie in Tabby with an example conversation, project list and five-step task plan](assets/codie-dark.png)
+> Make the gallery load faster on mobile. Show me the results before we deploy.
 
-[See the light theme and Files panel](assets/codie-light.png)
+In this example, Codex has finished four of five steps. You can compare the before-and-after numbers, download the report and decide whether to deploy. Meanwhile, Claude Code is reviewing the mobile layout in another chat.
+
+![Codie showing active tasks on the left, a performance report in chat and a five-step plan on the right](assets/codie-dark.png)
+
+[See the same task in light mode with the Files panel open](assets/codie-light.png)
+
+## What you can do
+
+- **Describe a task by voice or show the problem.** Dictate a message, edit the transcript and paste a screenshot. Speech recognition runs on your computer.
+- **Plan before making changes.** Open **Plan** or type `/steps`. Review and edit the proposed checklist, then approve it. The next step stays visible above the chat.
+- **Run tasks in parallel.** Give Codex and Claude Code separate tasks. Switch between connected servers without stopping work. Each server keeps its own chats, drafts and queue.
+- **See what needs your attention.** Open **Needs input** to answer questions or review permission requests. Queue a follow-up while the agent is busy.
+- **Get files back from the server.** Click a report in a reply to download it. Open **Files** to find earlier results or view an image full screen.
+- **Choose how each task runs.** Select the model, reasoning effort and work mode where supported. Adjust notifications, themes and panel widths in Codie.
+
+The interface supports English, French, German, Spanish, Russian and Simplified Chinese.
 
 ## Install Codie 0.9.12
 
@@ -29,16 +44,6 @@ Use the packages above. GitHub’s **Code → Download ZIP** contains this guide
 3. Click **Codie** next to the new tab button, or press **Ctrl+Shift+K** on Windows or **⌘⇧K** on Mac. Press the same shortcut to return to the terminal.
 4. **To switch to English**, type `/language` in the chat. Choose **English** under **Язык интерфейса** and click **Сохранить** (Save). The interface starts in Russian on a fresh profile.
 5. Choose **New task**, select your agent and working folder, and send a message.
-
-## What you can do
-
-- **Keep track of long tasks.** Open **Plan** or type `/steps`. Review a proposed checklist, edit it and approve it when you are ready. The next step stays visible above the chat.
-- **Manage several sessions.** Switch servers from the bottom left, find chats that need your input and queue a follow-up while an agent works.
-- **Share files.** Paste a screenshot, preview an image at full size or download a report directly from a reply. The **Files** panel keeps links together.
-- **Control each chat.** Choose a model, reasoning effort and work mode when supported by the agent. Review permission requests before approving actions.
-- **Set up your workspace.** Drag either edge of the chat to resize it. Double-click a divider to reset it. Choose a theme, notification volume and separate languages for the interface and dictation.
-
-The interface supports English, French, German, Spanish, Russian and Simplified Chinese.
 
 ## Where your data goes
 
