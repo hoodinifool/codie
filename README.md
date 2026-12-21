@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/codie.png" width="92" alt=""></p>
 <h1 align="center">Codie for Tabby</h1>
 <p align="center">Chat with Codex and Claude Code over SSH, right inside your terminal.</p>
-<p align="center"><a href="https://github.com/hoodinifool/codie/releases/download/v0.9.11/Codie-0.9.11-Windows.zip"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hoodinifool/codie/releases/download/v0.9.11/Codie-0.9.11-macOS-Universal.zip"><strong>Download for Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hoodinifool/codie/releases/latest">Release notes</a></p>
+<p align="center"><a href="https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-Windows.zip"><strong>Download for Windows</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-macOS-Universal.zip"><strong>Download for Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hoodinifool/codie/releases/latest">Release notes</a></p>
 
 Codie uses the SSH connection you already have open in [Tabby](https://github.com/Eugeny/tabby). Pick a project on your server, ask an agent to make a plan, then follow each step as it runs. Switch back to the terminal with one shortcut.
 
@@ -9,16 +9,16 @@ Codie uses the SSH connection you already have open in [Tabby](https://github.co
 
 [See the light theme and Files panel](assets/codie-light.png)
 
-## Install Codie 0.9.11
+## Install Codie 0.9.12
 
 Open Tabby once to create your profile. Quit it completely, including the Windows tray icon, then extract the entire ZIP.
 
 | Platform | Full installer | Smaller download | Run |
 | --- | --- | --- | --- |
-| Windows x64 | [Windows · 180 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.11/Codie-0.9.11-Windows.zip) | [Update · 4.3 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.11/Codie-0.9.11-Update.zip) | `Install.cmd` or `Update.cmd` |
-| macOS 13.3+ · Apple silicon and Intel | [Universal · 180 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.11/Codie-0.9.11-macOS-Universal.zip) | [Mini · 4.2 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.11/Codie-0.9.11-macOS-Mini.zip) | `Install.command` |
+| Windows x64 | [Windows · 180 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-Windows.zip) | [Update · 4.3 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-Update.zip) | `Install.cmd` or `Update.cmd` |
+| macOS 13.3+ · Apple silicon and Intel | [Universal · 180 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-macOS-Universal.zip) | [Mini · 4.2 MiB](https://github.com/hoodinifool/codie/releases/download/v0.9.12/Codie-0.9.12-macOS-Mini.zip) | `Install.command` |
 
-**Choose the full installer for a first install.** It includes the multilingual Whisper model for local dictation. The smaller packages reuse an existing model or download it from Hugging Face. [SHA-256 checksums](https://github.com/hoodinifool/codie/releases/download/v0.9.11/SHA256SUMS.txt) are available for all four ZIPs.
+**Choose the full installer for a first install.** It includes the multilingual Whisper model for local dictation. The smaller packages reuse an existing model or download it from Hugging Face. [SHA-256 checksums](https://github.com/hoodinifool/codie/releases/download/v0.9.12/SHA256SUMS.txt) are available for all four ZIPs.
 
 Use the packages above. GitHub’s **Code → Download ZIP** contains this guide and screenshots.
 
@@ -54,4 +54,8 @@ If the toolbar button is missing, quit Tabby completely, reopen it and connect t
 
 [Report an issue](https://github.com/hoodinifool/codie/issues/new) with your OS, Tabby version, Codie version and steps to reproduce it. Remove personal data and server details first.
 
-Codie is an independent plugin distributed under the [MIT License](LICENSE). Each release includes third-party notices in the `vendor` and `voice` folders.
+## License
+
+Codie is an independent plugin licensed under [PolyForm Shield 1.0.0](LICENSE). You can use it for free at home and at work, and adapt it for your own needs. The license restricts using Codie to offer a competing product or service, even for free.
+
+Third-party components retain their own licenses. Each download includes their notices in the `vendor` and `voice` folders.
